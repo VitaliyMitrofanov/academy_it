@@ -4,7 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="513a0fbb-8030-4aa3-8e4f-b8e9e8eef8eb" name="Changes" comment="Задания по урокам 1, 2." />
+    <list default="true" id="513a0fbb-8030-4aa3-8e4f-b8e9e8eef8eb" name="Changes" comment="Задания по урокам 1, 2.">
+      <change afterPath="$PROJECT_DIR$/DZ_1.3.1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DZ_1.3.2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DZ_1.4.1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DZ_1.4.2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DZ_1.1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Checked/DZ_1.1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DZ_1.2.py" beforeDir="false" afterPath="$PROJECT_DIR$/Checked/DZ_1.2.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,10 +28,25 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;VitaliyMitrofanov&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/VitaliyMitrofanov/academy_it.git&quot;,
+    &quot;accountId&quot;: &quot;c7ad9a49-f668-4f70-bd9b-38ed9f8891f2&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="32NLO9kW98R05zVZLSgElmXJPyF" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -33,11 +56,20 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.DZ_1.1.executor": "Run",
     "Python.DZ_1.2.executor": "Run",
+    "Python.DZ_1.3.1.executor": "Run",
+    "Python.DZ_1.3.2.executor": "Run",
+    "Python.DZ_1.4.1.executor": "Run",
+    "Python.DZ_1.4.2.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\PyCharm\PythonProject\academy_it\Checked" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -61,7 +93,15 @@
       <option name="project" value="LOCAL" />
       <updated>1757261316080</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Задания по урокам 1, 2.">
+      <option name="closed" value="true" />
+      <created>1757261591864</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1757261591864</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
